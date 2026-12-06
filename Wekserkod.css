@@ -1,13 +1,6 @@
 
 body {
-    background-color: #080808 !important;
-    background-image:
-        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)),
-        url("https://i.imgur.com/t2L8fwq.jpeg") !important;
-    background-position: center center !important;
-    background-size: cover !important;
-    background-attachment: fixed !important;
-    background-repeat: no-repeat !important;
+    background: #080808 !important;
     font-family: "Times New Roman", serif;
     color: #d0cccc;
 }
@@ -19,7 +12,10 @@ body {
 }
 
 .col-md-9 {
-    background: transparent !important;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)),
+        url("https://i.imgur.com/t2L8fwq.jpeg") center center / cover no-repeat !important;
+    background-attachment: scroll !important;
 }
 
 .main {
