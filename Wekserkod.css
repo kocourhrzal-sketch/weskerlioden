@@ -14,10 +14,10 @@ body {
 .col-md-9 {
     background-color: #080808 !important;
     background-image:
-        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)),
+        linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.45)),
         url("https://i.imgur.com/t2L8fwq.jpeg") !important;
     background-position: center center !important;
-    background-size: cover !important;
+    background-size: 100% auto !important;
     background-repeat: no-repeat !important;
     background-attachment: scroll !important;
 }
@@ -46,6 +46,18 @@ body {
     color: #d0cccc;
     font-family: "Times New Roman", serif;
     text-align: center;
+
+    transition: all 0.4s ease;
+    transform: scale(1);
+    cursor: pointer;
+}
+
+.WeskerBox:hover {
+    transform: scale(1.08);
+    background: rgba(0, 0, 0, 0.97);
+    border: 1px solid #c00000;
+    box-shadow: 0 0 25px rgba(180, 0, 0, 0.65);
+    z-index: 10;
 }
 
 .WeskerBox h2 {
@@ -56,8 +68,4 @@ body {
     text-transform: uppercase;
     border-bottom: 1px solid #5c2525;
     padding-bottom: 12px;
- }
-
-.col-md-9 {
-    outline: 5px solid red !important;
 }
