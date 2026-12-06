@@ -7,14 +7,18 @@ body {
 
 .container.main {
     background: transparent !important;
-    border: none
+    border: none;
     box-shadow: none !important;
 }
 
 .col-md-9 {
-    background:
+    background-color: #080808 !important;
+    background-image:
         linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)),
-        url("https://i.imgur.com/t2L8fwq.jpeg") center center / cover no-repeat !important;
+        url("https://i.imgur.com/t2L8fwq.jpeg") !important;
+    background-position: center center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
     background-attachment: scroll !important;
 }
 
