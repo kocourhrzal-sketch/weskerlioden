@@ -17,7 +17,7 @@ body {
         linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.45)),
         url("https://i.imgur.com/t2L8fwq.jpeg") !important;
     background-position: center top !important;
-    background-size: 100% auto !important;
+    background-size: 750px !important;
     background-repeat: no-repeat !important;
     background-attachment: scroll !important;
 }
