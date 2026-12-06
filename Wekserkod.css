@@ -56,4 +56,6 @@ body {
     text-transform: uppercase;
     border-bottom: 1px solid #5c2525;
     padding-bottom: 12px;
+.col-md-9 {
+    outline: 5px solid red !important;
 }
