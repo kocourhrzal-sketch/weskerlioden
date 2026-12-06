@@ -7,7 +7,7 @@ body {
 
 .container.main {
     background: transparent !important;
-    border: 15px solid #8b0000;
+    border: none
     box-shadow: none !important;
 }
 
