@@ -1,13 +1,16 @@
 
 
-body
- {
-    background:
-        linear-gradient(rgba(0,0,0,0.40), rgba(0,0,0,0.65)),
-        url("https://https://i.imgur.com/t2L8fwq.jpeg") center center / cover fixed no-repeat !important;
-    background-color: #080808 !important;
-    font-family: "Times New Roman", serif !important;
-    color: #d0cccc !important;
+body {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.65)),
+        url("https://i.imgur.com/t2L8fwq.jpeg");
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #080808;
+    font-family: "Times New Roman", serif;
+    color: #d0cccc;
 }
 
 body, p, div, span {
